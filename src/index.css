@@ -1,1 +1,54 @@
-@import "tailwindcss";
+/* @import "tailwindcss";
+
+@theme {
+    --font-sans: "Figtree", system-ui, sans-serif;
+
+    --color-page: #f3f8f9;
+    --color-ink: #0c2a3a;
+    --color-muted: #526b78;
+    --color-brand: #0a7c8c;
+    --color-brand-dark: #086572;
+    --color-pulse: #d6334a;
+    --color-soft: #dff0f2;
+    --color-line: #d3e1e5;
+
+    --animate-pulse-draw: pulse-draw 2.4s linear infinite;
+
+    @keyframes pulse-draw {
+        0% {
+            stroke-dashoffset: 100;
+            opacity: 1;
+        }
+
+        70% {
+            stroke-dashoffset: 0;
+            opacity: 1;
+        }
+
+        100% {
+            stroke-dashoffset: 0;
+            opacity: 0;
+        }
+    }
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        html {
+            scroll-behavior: auto;
+        }
+    }
+
+    body {
+        @apply bg-page font-sans text-ink leading-relaxed;
+    }
+
+    :focus-visible {
+        outline: 3px solid var(--color-pulse);
+        outline-offset: 2px;
+    }
+} */
